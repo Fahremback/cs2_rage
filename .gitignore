@@ -1,0 +1,28 @@
+# Build outputs
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.iobj
+*.ipdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+
+# VS directories
+.vs/
+Cs2 Rage/x64/
+*.tlog/
+
+# User-specific files
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build logs
+*.log
